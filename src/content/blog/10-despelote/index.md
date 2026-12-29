@@ -16,7 +16,7 @@ También es un juego que yo no catalogaría como "entretenido", y ustedes saben 
 
 ![despelote-2](./despelote2.jpg)
 
-Cosas como tener que cuidar a la hermana chica en la calle, la venta de X cosa extremadamente nacional en la misma plaza, salir a jugar a la pelota con tus amigos, quedar todo sucio por jugar en la calle justo cuando tenías una fiesta con tus papás, ver las clasificatorias al mundial con la calculadora en la mano a ver si al fin tu selección lograba clasificar, el "*jugamos como nunca, perdimos como siempre*".
+Cosas como tener que cuidar a la hermana chica en la calle, la venta de X cosa extremadamente nacional en la misma plaza, salir a jugar a la pelota con tus amigos, quedar todo sucio por jugar en la calle justo cuando tenías una fiesta con tus papás, ver las clasificatorias al mundial con la calculadora en la mano a ver si al fin tu selección lograba clasificar, el "*jugamos como nunca, perdimos como siempre*" o esa dicotomía de estar celebrando triunfos futbolísticos mientras *el país se cae a pedazos* (:p).
 
 Sin tratar de hacerte llorar, son estos detalles los que hacen que la obra se sienta emotiva; **te hace reconectar con recuerdos difusos** (palabra que creo que queda súper bien, porque el estilo artístico da justamente esa sensación de recuerdos borrosos). En lo personal me encantaría reconectar con ese amor por la selección que, francamente, hoy es muy difícil de sentir.
 
