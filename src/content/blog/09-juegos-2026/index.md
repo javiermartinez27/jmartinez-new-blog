@@ -1,5 +1,5 @@
 ---
-title: "Algunos juegos que jugué en 2026"
+title: "Mis juegos de 2026"
 description: "Opinión sobre juegos que toqué durante el año."
 date: "Dec 28 2026"
 ---
@@ -144,7 +144,7 @@ Pero hay días que no creo eso y creo que es de los mejores juegos que he jugado
 
 Me compré la Switch por este juego. No sé si valió la pena, pero ahora tengo Switch 2. 
 
-*Nah*, si valió la pena. Creo que *Pokopia* fue el catalizador que recuperara mi cariño a Pokémon, porque es un juego que también trata a la saga y sus fans con muchísimo respeto. Yo pensé que iba a ser *Animal Crossing meets Pokémon* pero es muchísimo más que eso. Viene con ideas fresquísimas que pegan muy bien con el coleccionismo de criaturas, y solo el hecho de habitar un mundo con ellas es increíblemente gratificante.
+*Nah*, si valió la pena. Creo que *Pokopia* fue el catalizador que me hizo recuperar mi cariño a Pokémon, porque es un juego que también trata a la saga y sus fans con muchísimo respeto. Yo pensé que iba a ser *Animal Crossing meets Pokémon* pero es muchísimo más que eso. Viene con ideas fresquísimas que pegan muy bien con el coleccionismo de criaturas, y solo el hecho de habitar un mundo con ellas es increíblemente gratificante.
 
 También me abruma muchísimo porque tienes opciones infinitas para crear y modelar el mundo a tu gusto.
 
@@ -200,9 +200,9 @@ Alerta de juego meme. No voy a decir mucho, es ridículo, pero estuve toda una t
 
 ![Void Stranger](./void-stranger.jpg)
 
-Otro juego con profundidad extrema. Es un... *metroidbrainia* (odio el término). 
+Otro con profundidad extrema. Es un... *metroidbrainia* (odio el término). 
 
-Es buenísimo y me retorció el cerebro una multitud de veces. Saqué los 2 primeros finales feliz de la vida. Peeeeero hay solo una cantidad finita de *sokobans que quiero resolver al hilo antes de aburrirme, y esa cantidad es inferior a 20 horas.
+Es buenísimo y me retorció el cerebro una multitud de veces. Saqué los 2 primeros finales feliz de la vida. Peeeeero hay solo una cantidad finita de *sokobans* que quiero resolver al hilo antes de aburrirme, y esa cantidad es inferior a 20 horas.
 
 ## Star Wars: Outlaws
 
@@ -214,7 +214,7 @@ Súper meh. Parte bien, y el mundo *Star Wars* está muy bien construido. Pero a
 
 ![Pacific Drive](./pacific-drive.jpg)
 
-Le tenía mucha fe a este juego y no me gustó. El concepto me sigue llamando muchísimo, pero lo encuentro demasiado *chill*. Me hubiese gustado más profundidad y más dificultad. Si bien esto último se puede ajustar con opciones del juego, yo soy muy defensor de que los juegos deberían tener menos opciones de esta y estar ajustados a lo que el desarrollador quiere hacer sentir.
+Le tenía mucha fe y no me gustó. El concepto me sigue llamando muchísimo, pero lo encuentro demasiado *chill*. Me hubiese gustado más profundidad y más dificultad. Si bien esto último se puede ajustar con opciones del juego, yo soy muy defensor de que los juegos deberían tener menos opciones de esta y estar ajustados a lo que el desarrollador quiere hacer sentir.
 
 ## The Witcher
 
@@ -424,7 +424,7 @@ Estamos jugando a este pseudo lite-ARPG en este momento con la Moi y está inter
 
 ![Despelote](./despelote.jpg)
 
-El último juego que terminé este año. Me encantó y hablaré más de él en una nota que ya estoy escribiendo, *pérense nomá*.
+El último juego que terminé este año. Me encantó y hablo más de él en [esta nota que acabo de escribir](/blog/10-despelote)
 
 --- 
 
