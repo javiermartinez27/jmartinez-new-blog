@@ -20,7 +20,7 @@ Termina el año y nuevamente escuché mucha música nueva. Amo hacerlo y espero 
 
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/2N7r4hTbA7bjN6kH8paApN?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
-Shallow Alcove se metió en mi lista del año pasado con un EP, y en esta con el lanzamiento de su primer disco. Es un folk bellísimo, algo *carreado* con la voz tan suave de Graci. El disco es un poco más experimental (?) que el EP, lo que no me gusta tanto en el folk, pero está muy bien de todas formas.
+Shallow Alcove se metió en mi lista del año pasado con un EP, y en esta con el lanzamiento de su primer disco. Es un folk bellísimo, algo *carreado* con la voz tan suave de Gracie. El disco es un poco más experimental (?) que el EP, lo que no me gusta tanto en el folk, pero está muy bien de todas formas.
 
 ## Cameron Winter - Live at Carnegie Hall
 
@@ -124,7 +124,7 @@ Creo que fue el primer disco que me gustó muchísimo en el año. AURORA ya nos 
 
 El disco más experimental que van a ver/escuchar en esta lista, o casi. En verdad es la misma melodía repetida durante 40 minutos. Se siente hipnótica y trascendental, casi que no quieres salir de esa monotonía y... *diosmio creo que entendí el drone*.
 
-Pero realmente la razón por la que me gustó es porque descubrí el hurdy-gurdy. Cómo se va a llamar así un instrumento lol.
+Pero realmente la razón por la que me gustó es porque gracias a este disco descubrí el hurdy-gurdy. Cómo se va a llamar así un instrumento lol.
 
 ## teodioteodio - Echaremos el cielo abajo a patadas
 
@@ -204,7 +204,7 @@ Brutal. Incómodo. Potente. Unas letras increíbles y una forma de cantar desesp
 
 Este disco tiene 6 canciones. 2 me encantan y 4 son buenísimas.
 
-Entre las 2 que me encantan tienes la mitad del disco. Pornomiseria es mi canción del año.
+Entre las 2 que me encantan tienes la mitad del disco. *Pornomiseria* sí es mi canción del año.
 
 ## Inundaremos - Tanquemante
 
@@ -214,7 +214,7 @@ Entre las 2 que me encantan tienes la mitad del disco. Pornomiseria es mi canci�
 
 Se lleva el premio a mi mayor cambio de opinión del año. Cuando lo escuché la primera vez no me gustó mucho salvo las últimas 2 canciones. No me gustó la voz en lo absoluto y sentí que era pop de guitarras que trataba de ser nueva escena. 
 
-No obstante, algo había que me hacía escucharlo, y ahora creo que tienen algo bellísimo entre manos. Sí, es medio pop de guitarras, pero con letras que dicen mucho más que cualquier canción de esa época. Ahora esos arreglos de piano y de saxofón me llenan el alma y me meten en una emotividad tremenda. Weno weno weno.
+No obstante, algo había que me hacía volver a él, y ahora creo que tienen algo bellísimo entre manos. Sí, es medio pop de guitarras, pero con letras que dicen mucho más que cualquier canción de esa época. Ahora esos arreglos de piano y de saxofón me llenan el alma y me meten en una emotividad tremenda. Weno weno weno.
 
 # Mis 3 discos favoritos de 2026
 
