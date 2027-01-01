@@ -234,7 +234,7 @@ Temas favs: *stupid song*, *the cure*, *cigarette smoke*.
 
 Antes de su increible adición en *GTA VI*, Carly sacó una locura de disco que dura una hora y media... y que a pesar de eso no se hace largo en ningún momento. 
 
-Es extremadamente dinámico, con beats y momentos que te meten en una especie de trance hipótico, dividido en dos secciones que hacen esto con conceptos muy diferentes. *Day* es una especie de pop onírico, medio *bedroom pop* súper chill, mientras que *Night* es más bailable, con muchos momentos que recuerdan a, por ejemplo, Dua Lipa, con esas líneas de bajo que van durísimas.
+Es extremadamente dinámico, con beats y momentos que te meten en una especie de trance hipnótico, dividido en dos secciones que hacen esto con conceptos muy diferentes. *Day* es una especie de pop onírico, medio *bedroom pop* súper chill, mientras que *Night* es más bailable, con muchos momentos que recuerdan a, por ejemplo, Dua Lipa, con esas líneas de bajo que van durísimas.
 
 Y encima después saca la versión *Continued* con... 10 CANCIONES MÁS!!!
 
